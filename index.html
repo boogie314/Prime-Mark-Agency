@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Alpha Command Suite</title>
+    <!-- Tailwind CSS Engine -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Vector Architecture -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .glass {
+            background: rgba(17, 17, 21, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .gold-glow {
+            box-shadow: 0 0 25px -5px rgba(212, 175, 55, 0.25);
+        }
+        .gold-border-focus:focus {
+            border-color: #d4af37 !important;
+            box-shadow: 0 0 0 1px #d4af37 !important;
+        }
+        ::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #222226;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-[#070709] text-gray-200 font-sans antialiased selection:bg-[#d4af37]/20 selection:text-white">
+
+    <!-- ========================================================= -->
+    <!-- PREMIUM METALLIC GOLD & CHARCOAL LOGIN GATEWAY -->
+    <!-- ========================================================= -->
+    <div id="auth-screen" class="fixed inset-0 z-50 flex items-center justify-center bg-[#09090C] px-4 transition-all duration-500">
+        <!-- Intense Golden Amber Core Light -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-tr from-[#d4af37]/10 to-amber-600/5 blur-[140px] rounded-full pointer-events-none"></div>
+        
+        <div class="w-full max-w-md bg-[#111115] border border-[#d4af37]/20 rounded-2xl p-8 shadow-2xl gold-glow relative z-10">
+            <!-- Top Gold Aesthetic Header -->
+            <div class="text-center mb-8">
+                <div class="inline-flex h-14 w-14 bg-gradient-to-b from-[#f3e7c4] via-[#d4af37] to-[#aa820a] rounded-xl items-center justify-center font-serif text-black shadow-xl shadow-[#d4af37]/10 text-2xl font-bold mb-4 tracking-tighter">Ω</div>
+                <h1 class="text-2xl font-bold tracking-tight bg-gradient-to-b from-white via-[#f3e7c4] to-[#d4af37] bg-clip-text text-transparent">CEO Command Gateway</h1>
+                <p class="text-xs text-amber-100/50 font-mono tracking-widest uppercase mt-2">Secure Sovereign Link</p>
+            </div>
+
+            <form id="login-form" class="space-y-4">
+                <div>
+                    <label class="block text-[10px] uppercase tracking-widest text-[#d4af37] font-bold mb-1.5 font-mono">Secure Access Handle</label>
+                    <input type="email" id="login-email" required value="kipngenod314@gmail.com" class="w-full bg-[#16161F] border border-white/5 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 focus:outline-none gold-border-focus transition-all duration-300">
+                </div>
+                <div>
+                    <label class="block text-[10px] uppercase tracking-widest text-[#d4af37] font-bold mb-1.5 font-mono">Cryptographic Keyphrase</label>
+                    <input type="password" id="login-password" required value="boogiecoin#314" class="w-full bg-[#16161F] border border-white/5 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-600 focus:outline-none gold-border-focus transition-all duration-300">
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-gradient-to-r from-[#d4af37] via-[#f3e7c4] to-[#aa820a] hover:brightness-110 text-black font-bold text-xs uppercase tracking-widest py-3.5 px-4 rounded-xl shadow-lg transition-all duration-300">
+                        Authorize Identity <i class="fa-solid fa-shield-halved ml-1"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- ========================================================= -->
+    <!-- MAIN CENTRAL OPERATIONS PLATFORM -->
+    <!-- ========================================================= -->
+    <div id="main-dashboard" class="flex h-screen overflow-hidden hidden">
+        
+        <!-- SIDEBAR NAVIGATION MODULE -->
+        <aside class="w-72 bg-[#0C0C10] border-r border-white/5 p-6 flex flex-col justify-between hidden lg:flex">
+            <div>
+                <div class="flex items-center gap-3 mb-10 px-2">
+                    <div class="h-8 w-8 bg-gradient-to-b from-[#f3e7c4] to-[#aa820a] rounded-xl flex items-center justify-center font-bold text-black text-sm">Ω</div>
+                    <span class="text-sm font-bold tracking-widest font-mono text-white">COMMAND CONSOLE</span>
+                </div>
+                <nav class="space-y-1">
+                    <a href="#" class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white text-xs uppercase tracking-wider font-mono transition">
+                        <i class="fa-solid fa-cube text-[#d4af37]"></i> Central Node
+                    </a>
+                </nav>
+            </div>
+            <div class="border-t border-white/5 pt-4">
+                <button onclick="logout()" class="w-full flex items-center gap-3 px-4 py-3 text-xs uppercase tracking-wider font-mono text-gray-500 hover:text-rose-400 hover:bg-rose-500/5 rounded-xl border border-transparent hover:border-rose-500/10 transition-all duration-200">
+                    <i class="fa-solid fa-lock"></i> Terminate Link
+                </button>
+            </div>
+        </aside>
+
+        <!-- APPLICATION MAIN GRID LAYOUT -->
+        <main class="flex-1 flex flex-col overflow-y-auto bg-[#070709]">
+            
+            <!-- APPLICATION SYSTEM HEADER -->
+            <header class="bg-[#0C0C10]/80 backdrop-blur-md sticky top-0 z-40 border-b border-white/5 px-8 py-4 flex justify-between items-center">
+                <div>
+                    <p class="text-[10px] text-[#d4af37] font-mono font-bold uppercase tracking-widest">Sovereign Cluster State</p>
+                    <h1 class="text-lg font-bold text-white tracking-tight">Prime Mark Agency</h1>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span id="live-clock" class="text-xs text-gray-400 font-mono bg-white/5 border border-white/5 px-3 py-1.5 rounded-xl">00:00:00 UT</span>
+                    <div class="w-8 h-8 rounded-xl bg-gradient-to-b from-[#f3e7c4] to-[#aa820a] flex items-center justify-center font-bold text-black text-xs">A</div>
+                </div>
+            </header>
+
+            <!-- CORE DATA PANELS GRID CONTAINER -->
+            <div class="p-8 max-w-7xl w-full mx-auto space-y-8">
+                
+                <!-- TOP INTEL HARDWARE STRIPS -->
+                <section class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="bg-[#0C0C10] p-5 rounded-2xl border border-white/5 flex items-center justify-between">
+                        <div>
+                            <p class="text-[10px] text-gray-400 font-mono uppercase tracking-wider">Asset Repository</p>
+                            <h3 id="total-projects-count" class="text-xl font-bold text-white mt-1">0</h3>
+                        </div>
+                        <div class="p-2.5 bg-indigo-500/10 text-indigo-400 rounded-xl text-xs"><i class="fa-solid fa-folder-tree"></i></div>
+                    </div>
+                    <div class="bg-[#0C0C10] p-5 rounded-2xl border border-white/5 flex items-center justify-between">
+                        <div>
+                            <p class="text-[10px] text-gray-400 font-mono uppercase tracking-wider">Gross Capital Ledger</p>
+                            <h3 id="net-liquidity-display" class="text-xl font-bold text-emerald-400 mt-1">$0.00</h3>
+                        </div>
+                        <div class="p-2.5 bg-emerald-500/10 text-emerald-400 rounded-xl text-xs"><i class="fa-solid fa-wallet"></i></div>
+                    </div>
+                    <div class="bg-[#0C0C10] p-5 rounded-2xl border border-white/5 flex items-center justify-between">
+                        <div>
+                            <p class="text-[10px] text-gray-400 font-mono uppercase tracking-wider">Hydration Metric</p>
+                            <h3 id="water-display" class="text-xl font-bold text-blue-400 mt-1">0 ml</h3>
+                        </div>
+                        <div class="p-2.5 bg-blue-500/10 text-blue-400 rounded-xl text-xs"><i class="fa-solid fa-glass-water"></i></div>
+                    </div>
+                    <div class="bg-[#0C0C10] p-5 rounded-2xl border border-white/5 flex items-center justify-between">
+                        <div>
+                            <p class="text-[10px] text-gray-400 font-mono uppercase tracking-wider">Productivity Streak</p>
+                            <h3 id="streak-display" class="text-xl font-bold text-amber-400 mt-1">0 Days</h3>
+                        </div>
+                        <div class="p-2.5 bg-amber-500/10 text-amber-400 rounded-xl text-xs"><i class="fa-solid fa-fire"></i></div>
+                    </div>
+                </section>
+
+                <!-- PIPELINE & STRATEGY ASSISTANT (MIDDLE GRID) -->
+                <section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    
+                    <!-- KANBAN DYNAMIC TASK MANAGER -->
+                    <div class="lg:col-span-2 bg-[#0C0C10] p-6 rounded-2xl border border-white/5 flex flex-col justify-between space-y-4">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <h2 class="text-sm font-bold uppercase tracking-wider font-mono text-white">Operational Pipelines</h2>
+                                <p class="text-[11px] text-gray-500">Live task deployment layout matrix</p>
+                            </div>
+                            <button onclick="injectNewTask()" class="text-[10px] uppercase font-mono font-bold px-3 py-1.5 bg-[#d4af37]/10 border border-[#d4af37]/20 text-[#d4af37] rounded-xl hover:bg-[#d4af37]/20 transition"><i class="fa-solid fa-plus mr-1"></i> Add Task</button>
+                        </div>
+                        
+                        <div class="grid grid-cols-3 gap-3 flex-1">
+                            <!-- TODO BLOCK -->
+                            <div class="bg-[#111116] p-3 rounded-xl border border-white/[0.02] flex flex-col space-y-2">
+                                <span class="text-[10px] uppercase font-mono font-bold text-gray-400 px-1 border-b border-white/5 pb-1 block">Todo Core</span>
+                                <div id="kanban-todo" class="space-y-2 flex-1 overflow-y-auto max-h-[220px]"></div>
+                            </div>
+                            <!-- IN PROGRESS BLOCK -->
+                            <div class="bg-[#111116] p-3 rounded-xl border border-white/[0.02] flex flex-col space-y-2">
+                                <span class="text-[10px] uppercase font-mono font-bold text-amber-400 px-1 border-b border-amber-500/10 pb-1 block">Active Execution</span>
+                                <div id="kanban-progress" class="space-y-2 flex-1 overflow-y-auto max-h-[220px]"></div>
+                            </div>
+                            <!-- DONE BLOCK -->
+                            <div class="bg-[#111116] p-3 rounded-xl border border-white/[0.02] flex flex-col space-y-2">
+                                <span class="text-[10px] uppercase font-mono font-bold text-emerald-400 px-1 border-b border-emerald-500/10 pb-1 block">Terminated / Done</span>
+                                <div id="kanban-done" class="space-y-2 flex-1 overflow-y-auto max-h-[220px]"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STRATEGY CO-PILOT MODULE -->
+                    <div class="bg-[#0C0C10] p-6 rounded-2xl border border-white/5 flex flex-col justify-between h-full space-y-4">
+                        <div>
+                            <h2 class="text-sm font-bold uppercase tracking-wider font-mono text-white"><i class="fa-solid fa-brain text-amber-400 mr-2"></i>Co-Pilot Analyzer</h2>
+                            <p class="text-[11px] text-gray-500 mb-3">Generates automated diagnostic summaries</p>
+                            <div id="ai-response-box" class="bg-[#111116] p-3 rounded-xl border border-white/5 text-[11px] text-gray-400 leading-relaxed font-mono min-h-[160px] max-h-[180px] overflow-y-auto">
+                                System reporting active. Send telemetry analysis command payload to trigger.
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <input type="text" id="ai-input" placeholder="Analyze metrics or map daily strategy..." class="flex-1 bg-[#16161F] border border-white/5 text-[11px] text-white rounded-xl px-3 py-2 focus:outline-none focus:border-[#d4af37] transition font-mono">
+                            <button onclick="triggerAIAnalysis()" class="px-3 bg-amber-600 hover:bg-amber-500 text-white rounded-xl text-xs transition"><i class="fa-solid fa-bolt"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EXTRA CORE UTILITIES MATRIX PANEL (LOWER GRID) -->
+                <section class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    
+                    <!-- REPOSITORY INPUT FORM -->
+                    <div class="bg-[#0C0C10] p-6 rounded-2xl border border-white/5 space-y-4">
+                        <h2 class="text-xs font-bold uppercase tracking-wider font-mono text-white"><i class="fa-solid fa-circle-plus text-indigo-400 mr-2"></i>Append Vector Profile</h2>
+                        <form id="project-form" class="space-y-3">
+                            <input type="text" id="proj-name" required placeholder="Asset title..." class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-indigo-500 transition font-mono">
+                            <input type="text" id="proj-tech" required placeholder="Architecture stack..." class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-indigo-500 transition font-mono">
+                            <select id="proj-status" class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-indigo-500 transition font-mono">
+                                <option value="Planning">Planning Vector</option>
+                                <option value="In Progress">Active Execution</option>
+                                <option value="Live">Live Cluster</option>
+                            </select>
+                            <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-[11px] uppercase tracking-wider py-2.5 px-4 rounded-xl transition">Deploy Matrix Row</button>
+                        </form>
+                    </div>
+
+                    <!-- LEDGER & LIQUIDITY MATRIX -->
+                    <div class="bg-[#0C0C10] p-6 rounded-2xl border border-white/5 space-y-4">
+                        <h2 class="text-xs font-bold uppercase tracking-wider font-mono text-white"><i class="fa-solid fa-cash-register text-emerald-400 mr-2"></i>Append Cash Delta</h2>
+                        <form id="finance-form" class="space-y-3">
+                            <div class="grid grid-cols-2 gap-2">
+                                <input type="number" id="tx-amount" required placeholder="Value ($)" class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-emerald-500 transition font-mono">
+                                <select id="tx-type" class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-emerald-500 transition font-mono">
+                                    <option value="Income">Income</option>
+                                    <option value="Expense">Expense</option>
+                                </select>
+                            </div>
+                            <input type="text" id="tx-desc" required placeholder="Transaction description..." class="w-full bg-[#16161F] border border-white/5 rounded-xl px-3 py-2 text-[11px] text-white focus:outline-none focus:border-emerald-500 transition font-mono">
+                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] uppercase tracking-wider py-2.5 px-4 rounded-xl transition">Commit Delta Entry</button>
+                        </form>
+                    </div>
+
+                    <!-- KNOWLEDGE VAULT REPOSITORY & TAG MATRIX -->
+                    <div class="bg-[#0C0C10] p-6 rounded-2xl border border-white/5 space-y-4 flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-xs font-bold uppercase tracking-wider font-mono text-white"><i class="fa-solid fa-brain text-purple-400 mr-2"></i>Knowledge Vault & Notes</h2>
+                            <textarea id="knowledge-text" rows="3" placeholder="Log deep technical insights, tags, book summaries or structural content drafts..." class="w-full bg-[#16161F] border border-white/5 rounded-xl p-3 text-[11px] text-white placeholder-gray-600 focus:outline-none focus:border-purple-500 resize-none font-mono mt-2"></textarea>
+                        </div>
+                        <div class="flex items-center justify-between text-[10px] font-mono text-gray-500 pt-1">
+                            <span><i class="fa-solid fa-floppy-disk mr-1 text-purple-400"></i> Auto-Sync Vault</span>
+                            <button onclick="clearVaultText()" class="hover:text-rose-400 transition">Purge Draft</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECURE REPOSITORY GRID LOG VIEW -->
+                <section class="bg-[#0C0C10] rounded-2xl border border-white/5 shadow-sm overflow-hidden">
+                    <div class="p-5 border-b border-white/5 flex justify-between items-center bg-white/[0.01]">
+                        <div>
+                            <h2 class="text-xs font-bold uppercase tracking-wider font-mono text-white">Central Infrastructure Inventory</h2>
+                        </div>
+                        <span class="text-[9px] bg-[#d4af37]/10 border border-[#d4af37]/20 text-[#d4af37] font-bold font-mono px-2.5 py-1 rounded-xl uppercase tracking-wider">Validated State Engine</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-[#111116] text-gray-400 text-[10px] uppercase tracking-widest font-mono border-b border-white/5">
+                                    <th class="py-4 px-6">Identified Cluster Variant</th>
+                                    <th class="py-4 px-6">Stack Profile Architecture</th>
+                                    <th class="py-4 px-6">Lifecycle Status</th>
+                                    <th class="py-4 px-6 text-right">Administrative Protocol</th>
+                                </tr>
+                            </thead>
+                            <tbody id="project-rows" class="divide-y divide-white/[0.02]"></tbody>
+                        </table>
+                 
